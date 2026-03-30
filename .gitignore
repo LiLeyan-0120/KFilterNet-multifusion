@@ -1,0 +1,32 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs
+outputs/
+data/raw/
+data/processed/
+*.log
+*.eps
+*.png
+*.pdf
+
+# Notebook checkpoints
+.ipynb_checkpoints/
