@@ -1,4 +1,4 @@
-# KFilterNet Multi-Sensor Fusion
+# KFilterNet: Robust Multi-Sensor Data Fusion Through Physics-Informed Neural Kalman Filtering
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9%2B-orange.svg)](https://pytorch.org/)
